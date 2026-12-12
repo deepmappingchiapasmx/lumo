@@ -1,0 +1,4 @@
+Guarda aqui los PNG generados con docs/arte/PROMPT_CHATGPT.md:
+hero_small.png, hero_big.png, hero_fire.png, musgon.png, erizo.png, bolido.png,
+murcielux.png, golem.png, items.png, tiles.png
+El juego los detecta solo al recargar la pagina. Los que falten se dibujan por codigo.

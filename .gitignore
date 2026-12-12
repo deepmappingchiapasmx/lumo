@@ -1,0 +1,16 @@
+# Paquete Tizen generado por Crear_App_TV.bat
+*.wgt
+Lumo.zip
+TV_App/index.html
+TV_App/sprites/
+
+# Python
+__pycache__/
+*.pyc
+
+# SO / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
